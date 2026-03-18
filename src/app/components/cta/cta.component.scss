@@ -1,0 +1,68 @@
+.cta {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  position: relative;
+}
+
+.cta-secondary {
+  background: linear-gradient(135deg, var(--secondary-color) 0%, #0f172a 100%);
+}
+
+.cta-box {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.cta-box h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.cta-box p {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.125rem;
+  line-height: 1.75;
+  margin-bottom: 1.5rem !important;
+}
+
+.cta-box a:not(.btn) {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.cta-box a:not(.btn):hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.cta-buttons .btn-primary {
+  background: #fff;
+  color: var(--primary-color);
+}
+
+.cta-buttons .btn-primary:hover {
+  background: var(--bg-light);
+  color: var(--primary-hover);
+}
+
+.cta-buttons .btn-outline {
+  border-color: #fff;
+  color: #fff;
+}
+
+.cta-buttons .btn-outline:hover {
+  background: #fff;
+  color: var(--primary-color);
+}
+
+.cta-secondary .cta-buttons .btn-outline:hover {
+  color: var(--secondary-color);
+}

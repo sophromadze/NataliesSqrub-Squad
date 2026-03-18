@@ -1,0 +1,173 @@
+.meet-natalie {
+  position: relative;
+  overflow: hidden;
+}
+
+/* About page: gradient + bubbles (showImage=true) */
+.meet-natalie:not(.meet-natalie--home) {
+  color: white;
+  background: linear-gradient(145deg, #0d9488 0%, #0f766e 40%, #134e4a 100%);
+}
+
+.meet-natalie:not(.meet-natalie--home)::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='15' cy='15' r='6' fill='%23ffffff' fill-opacity='0.06'/%3E%3Ccircle cx='55' cy='25' r='10' fill='%23ffffff' fill-opacity='0.05'/%3E%3Ccircle cx='85' cy='55' r='5' fill='%23ffffff' fill-opacity='0.06'/%3E%3Ccircle cx='25' cy='70' r='8' fill='%23ffffff' fill-opacity='0.05'/%3E%3Ccircle cx='70' cy='85' r='4' fill='%23ffffff' fill-opacity='0.06'/%3E%3Ccircle cx='45' cy='45' r='7' fill='%23ffffff' fill-opacity='0.04'/%3E%3Ccircle cx='90' cy='15' r='3' fill='%23ffffff' fill-opacity='0.05'/%3E%3Ccircle cx='10' cy='50' r='5' fill='%23ffffff' fill-opacity='0.05'/%3E%3C/svg%3E");
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Home page: white background, no bubbles (showImage=false) */
+.meet-natalie.meet-natalie--home {
+  background: var(--bg-white);
+  color: var(--text-dark);
+}
+
+.meet-natalie.meet-natalie--home .meet-natalie-title {
+  color: var(--text-dark);
+}
+
+.meet-natalie.meet-natalie--home .meet-natalie-title .name {
+  color: var(--primary-color);
+}
+
+.meet-natalie.meet-natalie--home .meet-natalie-body p {
+  color: var(--text-light);
+}
+
+.meet-natalie.meet-natalie--home .diff-title {
+  color: var(--text-dark);
+}
+
+.meet-natalie.meet-natalie--home .diff-item {
+  background: var(--bg-light);
+  border: 1px solid var(--border-color);
+  backdrop-filter: none;
+}
+
+.meet-natalie.meet-natalie--home .diff-item h4 {
+  color: var(--primary-color);
+}
+
+.meet-natalie.meet-natalie--home .diff-item p {
+  color: var(--text-light);
+}
+
+.meet-natalie .container {
+  position: relative;
+  z-index: 1;
+}
+
+.meet-natalie-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.meet-natalie-content:has(.meet-natalie-text.full-width) {
+  grid-template-columns: 1fr;
+}
+
+.meet-natalie-image {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+}
+
+.meet-natalie-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.meet-natalie-title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 1.75rem;
+  color: white;
+  line-height: 1.2;
+}
+
+.meet-natalie-title .name {
+  color: #99f6e4;
+  display: block;
+  margin-top: 0.15em;
+}
+
+.meet-natalie-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.meet-natalie-body p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.meet-natalie-text.full-width {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.diff-title {
+  margin-top: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.diff-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.diff-item {
+  padding: 1.25rem 1.5rem;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.diff-item h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  color: #99f6e4;
+}
+
+.diff-item p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .meet-natalie-content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .meet-natalie-image {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .meet-natalie-title .name {
+    display: inline;
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,41 @@
+<section id="about" class="meet-natalie section" [class.meet-natalie--home]="!showImage">
+  <div class="container">
+    <div class="meet-natalie-content">
+      @if (showImage) {
+        <div class="meet-natalie-image">
+          <img src="/images/natalie.webp" alt="Natalie - Owner of Natalie's Scrub Squad" width="400" height="500" />
+        </div>
+      }
+      <div class="meet-natalie-text" [class.full-width]="!showImage">
+        <h2 class="meet-natalie-title">About <span class="name">Natalie's Scrub Squad</span></h2>
+        <div class="meet-natalie-body">
+          <p>Founded in 2018 by Natalie, Natalie's Scrub Squad has been Mason's trusted house cleaning service for over six years. What started as one woman's commitment to providing exceptional cleaning services has grown into a team dedicated to transforming homes throughout Mason, West Chester, Deerfield Township, and surrounding Warren County communities.</p>
+          <p>We've cleaned thousands of homes and built lasting relationships with our clients—many of whom have been with us since day one. That loyalty speaks to our commitment to quality, reliability, and the genuine care we bring to every home we clean.</p>
+        </div>
+        <h3 class="diff-title">What Makes Us Different</h3>
+        <div class="diff-grid">
+          <div class="diff-item">
+            <h4>Honest & Trustworthy</h4>
+            <p>Your home is your sanctuary, and we treat it with the respect it deserves. We're fully insured and background-checked, so you can trust us with your most valuable space.</p>
+          </div>
+          <div class="diff-item">
+            <h4>Hardworking & Detail-Oriented</h4>
+            <p>We don't cut corners—literally or figuratively. Our team takes pride in thorough, meticulous cleaning that covers every surface, every room, every time.</p>
+          </div>
+          <div class="diff-item">
+            <h4>Customer Happiness is Our Mission</h4>
+            <p>There's nothing we love more than seeing our customers' happy faces when they walk into a sparkling clean home. Your satisfaction drives everything we do, and we won't rest until your space shines.</p>
+          </div>
+          <div class="diff-item">
+            <h4>Reliable & Consistent</h4>
+            <p>We show up on time, every time. Our clients stay with us year after year because they know they can count on consistent, high-quality cleaning service.</p>
+          </div>
+          <div class="diff-item">
+            <h4>Locally Owned & Operated</h4>
+            <p>As a Mason-based business, we're your neighbors. We care about our community and take pride in making local homes beautiful.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

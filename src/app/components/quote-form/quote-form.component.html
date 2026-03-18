@@ -1,0 +1,148 @@
+<section id="quote" class="quote section">
+  <div class="container">
+    <div class="quote-form-wrapper">
+      <h2 class="quote-title">Get Your Free Quote</h2>
+      <form [formGroup]="quoteForm" (ngSubmit)="onSubmit()" class="quote-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name *</label>
+            <input
+              type="text"
+              id="firstName"
+              formControlName="firstName"
+              placeholder="First Name"
+            />
+            <div *ngIf="quoteForm.get('firstName')?.invalid && quoteForm.get('firstName')?.touched" class="error">
+              First name is required
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input
+              type="text"
+              id="lastName"
+              formControlName="lastName"
+              placeholder="Last Name"
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone *</label>
+            <input
+              type="tel"
+              id="phone"
+              formControlName="phone"
+              placeholder="(513) 535-9574"
+            />
+            <div *ngIf="quoteForm.get('phone')?.invalid && quoteForm.get('phone')?.touched" class="error">
+              Phone is required
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              formControlName="email"
+              placeholder="Email"
+            />
+            <div *ngIf="quoteForm.get('email')?.invalid && quoteForm.get('email')?.touched" class="error">
+              Valid email is required
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group form-group-full">
+          <label for="homeAddress">Home Address *</label>
+          <input
+            type="text"
+            id="homeAddress"
+            formControlName="homeAddress"
+            placeholder="Home Address"
+          />
+          <div *ngIf="quoteForm.get('homeAddress')?.invalid && quoteForm.get('homeAddress')?.touched" class="error">
+            Home address is required
+          </div>
+        </div>
+
+        <div class="form-group form-group-full">
+          <label>What type of cleaning do you need *</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Residential Cleaning" />
+              <span>Residential Cleaning</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Commercial Cleaning" />
+              <span>Commercial Cleaning</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Recurring House Cleaning" />
+              <span>Recurring House Cleaning</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Deep Cleaning" />
+              <span>Deep Cleaning</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Move-In/Move-Out" />
+              <span>Move-In / Move-Out</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Post-Construction" />
+              <span>Post-Construction</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" formControlName="serviceType" value="Special Event" />
+              <span>Special Event</span>
+            </label>
+          </div>
+          <div *ngIf="quoteForm.get('serviceType')?.invalid && quoteForm.get('serviceType')?.touched" class="error">
+            Please select a cleaning type
+          </div>
+        </div>
+
+        <div class="form-group form-group-full">
+          <label for="message">Message (Optional)</label>
+          <textarea
+            id="message"
+            formControlName="message"
+            placeholder="Tell us about your cleaning needs..."
+            rows="4"
+          ></textarea>
+        </div>
+
+        <div class="form-group form-group-full consent-group">
+          <label class="checkbox-option">
+            <input type="checkbox" formControlName="consent" />
+            <span>I Consent to Receive SMS Notifications, Alerts &amp; Occasional Marketing Communication from Natalie's Scrub Squad. Text HELP to (513) 535-9574 for assistance. You can reply STOP to unsubscribe at any time.</span>
+          </label>
+          <div *ngIf="quoteForm.get('consent')?.invalid && quoteForm.get('consent')?.touched" class="error">
+            You must consent to receive communications
+          </div>
+        </div>
+
+        <div class="form-submit">
+          <button
+            type="submit"
+            class="btn btn-submit"
+            [disabled]="quoteForm.invalid || isSubmitting"
+          >
+            <span *ngIf="!isSubmitting">Submit</span>
+            <span *ngIf="isSubmitting">Sending...</span>
+          </button>
+        </div>
+
+        <div *ngIf="submitSuccess" class="success-message">
+          ✓ Thank you! We've received your request and will contact you soon.
+        </div>
+
+        <div *ngIf="submitError" class="error-message">
+          There was an error sending your request. Please try again or contact us at (513) 535-9574.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

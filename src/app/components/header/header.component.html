@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="container">
+    <nav class="navbar">
+      <a routerLink="/" class="logo" (click)="menuOpen = false">
+        <img src="/images/scrub-squad-logo.webp" alt="Scrub Squad" class="logo-img" />
+      </a>
+      <ul class="nav-links" [class.active]="menuOpen">
+        <li><a [routerLink]="['/']" (click)="menuOpen = false; scrollToTop()">Home</a></li>
+        <li><a routerLink="/services" (click)="menuOpen = false">Services</a></li>
+        <li><a routerLink="/about" (click)="menuOpen = false">About</a></li>
+        <li><a routerLink="/faq" (click)="menuOpen = false">FAQ</a></li>
+        <li><a routerLink="/get-quote" (click)="menuOpen = false" class="btn-quote">Get Quote</a></li>
+      </ul>
+      <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,58 @@
+<section id="faq" class="faq section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>Frequently Asked Questions About Our Cleaning Services</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" [class.open]="openIndex === 0">
+        <button type="button" class="faq-question" (click)="toggle(0)" [attr.aria-expanded]="openIndex === 0">
+          What areas do you serve?
+        </button>
+        <div class="faq-answer">
+          <p>We provide house cleaning services throughout Mason, Ohio and surrounding communities including West Chester, Deerfield Township, Lebanon, and areas within 20 miles of Mason.</p>
+        </div>
+      </div>
+      <div class="faq-item" [class.open]="openIndex === 1">
+        <button type="button" class="faq-question" (click)="toggle(1)" [attr.aria-expanded]="openIndex === 1">
+          How long does a typical cleaning take?
+        </button>
+        <div class="faq-answer">
+          <p>Most standard home cleanings take 2-4 hours depending on the size of your home and the level of cleaning needed.</p>
+        </div>
+      </div>
+      <div class="faq-item" [class.open]="openIndex === 2">
+        <button type="button" class="faq-question" (click)="toggle(2)" [attr.aria-expanded]="openIndex === 2">
+          Do I need to be home during the cleaning?
+        </button>
+        <div class="faq-answer">
+          <p>No, many of our clients provide us with a key or access code so we can clean while they're at work or running errands.</p>
+        </div>
+      </div>
+      <div class="faq-item" [class.open]="openIndex === 3">
+        <button type="button" class="faq-question" (click)="toggle(3)" [attr.aria-expanded]="openIndex === 3">
+          What cleaning products do you use?
+        </button>
+        <div class="faq-answer">
+          <p>We use professional-grade cleaning products that are effective and safe. We can also accommodate green cleaning or use your preferred products upon request.</p>
+        </div>
+      </div>
+      <div class="faq-item" [class.open]="openIndex === 4">
+        <button type="button" class="faq-question" (click)="toggle(4)" [attr.aria-expanded]="openIndex === 4">
+          Are you insured?
+        </button>
+        <div class="faq-answer">
+          <p>Yes, Natalie's Scrub Squad is fully insured for your peace of mind and protection.</p>
+        </div>
+      </div>
+      <div class="faq-item" [class.open]="openIndex === 5">
+        <button type="button" class="faq-question" (click)="toggle(5)" [attr.aria-expanded]="openIndex === 5">
+          How do I schedule a cleaning?
+        </button>
+        <div class="faq-answer">
+          <p>Simply call us at (513) 535-9574 or fill out our online booking form. We'll work with you to find a convenient time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

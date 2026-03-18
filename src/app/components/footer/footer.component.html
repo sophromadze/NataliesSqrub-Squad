@@ -1,0 +1,40 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <a routerLink="/" class="footer-logo">
+          <img src="/images/scrub-logo-long.webp" alt="Natalie's Scrub Squad" class="footer-logo-img" />
+        </a>
+        <p><strong>Natalie's Scrub Squad</strong><br>Professional House Cleaning Services<br>Mason, Ohio</p>
+        <p class="footer-area">Service Area: Mason, West Chester, Deerfield Township, Lebanon, and surrounding Warren County communities</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a [routerLink]="['/']" [fragment]="'home'" (click)="scrollToFragment('home')">Home</a></li>
+          <li><a routerLink="/services">Services</a></li>
+          <li><a routerLink="/about">About</a></li>
+          <li><a routerLink="/faq">FAQ</a></li>
+          <li><a routerLink="/get-quote">Get Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>📞 <a href="tel:+15135359574">(513) 535-9574</a></li>
+          <li>📧 <a href="mailto:info@NataliesScrubSquad.com">info&#64;NataliesScrubSquad.com</a></li>
+        </ul>
+        <p class="footer-hours"><strong>Hours</strong><br>Monday – Sunday: 8:00AM–8:00PM</p>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://www.facebook.com/NataliesScrubSquad" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ currentYear }} Natalie's Scrub Squad. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

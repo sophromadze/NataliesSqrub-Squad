@@ -1,0 +1,15 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+@Component({
+  selector: 'app-hero',
+  standalone: true,
+  imports: [RouterLink],
+  templateUrl: './hero.component.html',
+  styleUrl: './hero.component.scss'
+})
+export class HeroComponent {
+  scrollToFragment(fragment: string) {
+    setTimeout(() => document.getElementById(fragment)?.scrollIntoView({ behavior: 'smooth' }), 250);
+  }
+}
